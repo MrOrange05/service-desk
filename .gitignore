@@ -1,0 +1,13 @@
+# Клиент (React)
+client/node_modules/
+client/dist/
+client/.env
+
+# Сервер (.NET)
+server/*/bin/
+server/*/obj/
+server/*/Migrations/
+
+# Общее
+.DS_Store
+*.log
